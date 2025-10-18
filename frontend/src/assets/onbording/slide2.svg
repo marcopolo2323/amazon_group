@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+  <rect width="800" height="480" fill="#0f172a"/>
+  <circle cx="160" cy="240" r="96" fill="#f59e0b" opacity="0.25"/>
+  <circle cx="400" cy="240" r="96" fill="#22c55e" opacity="0.25"/>
+  <circle cx="640" cy="240" r="96" fill="#3b82f6" opacity="0.25"/>
+  <g fill="#fff" font-family="system-ui, -apple-system, Segoe UI" text-anchor="middle">
+    <text x="400" y="220" font-size="30" font-weight="700">Compra o alquila fácil</text>
+    <text x="400" y="260" font-size="18" opacity="0.9">Contacta afiliados verificados en minutos</text>
+  </g>
+</svg>
